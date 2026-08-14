@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#navbar-section {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#navbar-section ul li a:hover {
+    color: blueviolet !important;
+}
+
+
+#banner-home {
+    background-image: url("../images/banner-01.jpg");
+    width: 100%;
+    height: 80vh;
+}
+
+
+.tracking-wide {
+    letter-spacing: 1px;
+}
+
+.timeline-dot {
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.timeline-card {
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.hover-timeline-item:hover .timeline-dot {
+    background-color: var(--bs-primary) !important;
+    transform: translateX(-50%) scale(1.2) !important;
+}
+
+.hover-timeline-item:hover .timeline-card {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, .1) !important;
+    transform: translateY(-3px);
+}
+
+
+.tracking-wide {
+    letter-spacing: 1.5px;
+}
+
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+}
+
+.profile-img-wrapper {
+    transform: rotate(3deg);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.profile-img-wrapper:hover {
+    transform: rotate(0deg) scale(1.02);
+}
